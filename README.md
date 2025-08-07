@@ -2,6 +2,30 @@
 
 PoC demonstrating how to integrate a private repo into a public repository while maintaining separation for private logic and enabling secure access.
 
+## Table of Contents
+
+- [What is git submodule?](#what-is-git-submodule)
+- [Common Git submodule commands](#common-git-submodule-commands)
+- [Resources](#resources)
+- [Steps to build similar PoC yourself](#steps-to-build-similar-poc-yourself)
+  - [Option 1: Using Your Own Public Repository](#option-1-using-your-own-public-repository)
+  - [Option 2: Using a Forked Public Repository](#option-2-using-a-forked-public-repository)
+- [How I built this PoC](#how-i-built-this-poc)
+  - [Private Repo Structure](#private-repo-structure-git-submodule-poc-private)
+  - [Public Repo Structure](#public-this-repo-gin-api-structure)
+- [Building and Running this Project](#building-and-running-this-project)
+- [How to Handle Private Dependencies in Different Languages](#how-to-handle-private-dependencies-in-different-languages)
+  - [Go - Multiple Approaches](#go---multiple-approaches)
+  - [Java/Spring Boot - High Level Overview](#javaspring-boot---high-level-overview)
+- [Docker Considerations with Git Submodules](#docker-considerations-with-git-submodules)
+- [CI/CD Considerations](#cicd-considerations)
+  - [GitHub Actions Example](#github-actions-example)
+  - [Setting up CI/CD Access](#setting-up-cicd-access)
+- [Troubleshooting](#troubleshooting)
+  - [Common Issues and Solutions](#common-issues-and-solutions)
+  - [Access Control Matrix](#access-control-matrix)
+- [Conclusion](#conclusion)
+
 ## What is git submodule?
 
 Git submodules allow you to include one Git repository as a subdirectory of another Git repository. This means a "superproject" can track the state of an external "submodule" repository at a specific commit. This is particularly useful when:
