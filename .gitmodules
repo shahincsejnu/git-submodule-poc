@@ -1,0 +1,3 @@
+[submodule "private-auth-module"]
+	path = private-auth-module
+	url = https://github.com/shahincsejnu/git-submodule-poc-private.git
